@@ -71,3 +71,6 @@ Shows who is editing, which files they changed (with line counts), overlaps and 
 - The secret check in handoff looks at file names only, not at what's inside your code.
 - The dashboard is not an audit log: a collaborator could fake a status.
 - **Early version:** tested with a simulated GitHub, not yet with a real team.
+
+## License
+[MIT](LICENSE)

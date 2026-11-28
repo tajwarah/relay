@@ -76,7 +76,7 @@ cmd_setup() {
     mkdir -p "$root/.claude/skills"
     rm -rf "$root/.claude/skills/relay"
     mkdir -p "$root/.claude/skills/relay/scripts" "$root/.claude/skills/relay/references"
-    cp "$SKILL_DIR/SKILL.md" "$root/.claude/skills/relay/"
+    cp "$SKILL_DIR/SKILL.md" "$SKILL_DIR/LICENSE" "$root/.claude/skills/relay/"
     cp "$SKILL_DIR"/scripts/*.sh "$SKILL_DIR"/scripts/*.py "$root/.claude/skills/relay/scripts/"
     cp "$SKILL_DIR"/references/*.md "$root/.claude/skills/relay/references/"
     echo "skill copied to .claude/skills/relay (teammates get it when they clone)"
